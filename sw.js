@@ -3,9 +3,7 @@ const ASSETS = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./icon.svg",
-  "./assets/index-hNo3g3Eh.js",
-  "./assets/index-Ci9Cp8eR.css"
+  "./icon.svg"
 ];
 
 self.addEventListener("install", (event) => {
