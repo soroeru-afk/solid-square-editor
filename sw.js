@@ -1,11 +1,9 @@
-const CACHE_NAME = "solid-square-editor-cache-v101";
+const CACHE_NAME = "solid-square-editor-cache-v103";
 const ASSETS = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./icon.svg",
-  "./assets/index-CZzwOZJM.js",
-  "./assets/index-CobyfgAL.css"
+  "./icon.svg"
 ];
 
 self.addEventListener("install", (event) => {
