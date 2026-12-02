@@ -1,4 +1,4 @@
-const CACHE_NAME = "solid-square-editor-cache-v104";
+const CACHE_NAME = "solid-square-editor-cache-v105";
 const ASSETS = [
   "./",
   "./index.html",
