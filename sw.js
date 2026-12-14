@@ -1,7 +1,8 @@
-const CACHE_NAME = "solid-square-editor-cache-v111";
+const CACHE_NAME = "solid-square-editor-cache-v112";
 const ASSETS = [
   "./",
   "./index.html",
+  "./idb-storage-bridge.js",
   "./manifest.json",
   "./icon.svg",
   "./assets/index-Cc7DWjwQ.js",
