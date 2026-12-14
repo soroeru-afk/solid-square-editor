@@ -7,63 +7,8 @@
     <meta name="description" content="スクエアでソリッドなPWAテキストエディタ">
     <link rel="manifest" href="./manifest.json" />
     <title>Solid Square Editor</title>
-    <script>
-      (function () {
-        var KEY = 'solid-square-editor:pwa-initial-sized-v1';
-        function isStandalone() {
-          return (
-            window.matchMedia('(display-mode: standalone)').matches ||
-            window.matchMedia('(display-mode: window-controls-overlay)').matches ||
-            window.navigator.standalone === true
-          );
-        }
-        function applySize(force) {
-          if (!isStandalone()) return;
-          var fine = window.matchMedia('(pointer: fine)').matches;
-          var availW = window.screen.availWidth || window.innerWidth;
-          var availH = window.screen.availHeight || window.innerHeight;
-          if (!fine || availW < 1024) return;
-          if (!force) {
-            try { if (window.localStorage.getItem(KEY) === '1') return; } catch (e) {}
-          }
-          var targetW = Math.min(availW, Math.max(1280, Math.round(availW * 0.90)));
-          var targetH = Math.min(availH, Math.max(740, Math.round(availH * 0.90)));
-          var availLeft = window.screen.availLeft || 0;
-          var availTop = window.screen.availTop || 0;
-          var left = Math.max(availLeft, Math.round(availLeft + (availW - targetW) / 2));
-          var top = Math.max(availTop, Math.round(availTop + (availH - targetH) / 2));
-          function perform() {
-            if (!isStandalone()) return;
-            if (!force && window.outerWidth >= targetW - 40 && window.outerHeight >= targetH - 40) return;
-            try {
-              window.moveTo(left, top);
-              window.resizeTo(targetW, targetH);
-              window.moveTo(left, top);
-            } catch (e) {}
-          }
-          perform();
-          setTimeout(perform, 150);
-          setTimeout(function () {
-            perform();
-            try { window.localStorage.setItem(KEY, '1'); } catch (e) {}
-          }, 450);
-        }
-        applySize(false);
-        window.addEventListener('appinstalled', function () {
-          try { window.localStorage.removeItem(KEY); } catch (e) {}
-          setTimeout(function () { applySize(true); }, 120);
-        });
-        var mq = window.matchMedia('(display-mode: standalone)');
-        if (mq && typeof mq.addEventListener === 'function') {
-          mq.addEventListener('change', function () {
-            if (isStandalone()) setTimeout(function () { applySize(true); }, 120);
-          });
-        }
-      })();
-    </script>
-    <link rel="modulepreload" crossorigin href="./assets/index-Cc7DWjwQ.js">
-    <script type="module" src="./idb-storage-bridge.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DbWaZu07.css">
+    <script type="module" crossorigin src="./assets/index-ZYGPRXAC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CdsbWoiU.css">
   </head>
   <body>
     <div id="root"></div>

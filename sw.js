@@ -2,11 +2,8 @@ const CACHE_NAME = "solid-square-editor-cache-v112";
 const ASSETS = [
   "./",
   "./index.html",
-  "./idb-storage-bridge.js",
   "./manifest.json",
-  "./icon.svg",
-  "./assets/index-Cc7DWjwQ.js",
-  "./assets/index-DbWaZu07.css"
+  "./icon.svg"
 ];
 
 self.addEventListener("install", (event) => {
